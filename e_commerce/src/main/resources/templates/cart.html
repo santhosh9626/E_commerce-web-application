@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        
+        .navbar {
+            background-color: #232f3e;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            justify-content: space-between;
+        }
+
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+          .navbar .search-bar input {
+            padding: 8px;
+            width: 300px;
+        }
+
+        .navbar .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+       
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: scale(1.02);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-details {
+            padding: 15px;
+        }
+
+        .product-details h3 {
+            margin: 0 0 10px;
+        }
+
+        .product-details p {
+            margin: 5px 0;
+        }
+
+        .product-details .price {
+            font-weight: bold;
+            color: green;
+            margin-bottom: 10px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .buttons a, .butn {
+           padding: 8px 12px;
+           background-color: #ff9900;
+           border: none;
+           color: white;
+           cursor: pointer;
+           text-decoration: none;
+           border-radius: 4px;
+           display: inline-block; /* make button and link behave the same */
+        }
+
+
+        .buttons button:hover, .butn a:hover {
+            background-color: #e68a00;
+        }
+
+        .login-info {
+            color: white;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="navbar">
+    <div class="logo">Donuts Bar cafe</div>
+    <div class="search-bar">
+      <form action="search" method="get">
+        <input type="text" placeholder="Search for products..." name="productname">
+      <input type="submit" value="search">
+    </form>
+    </div>
+    <div class="nav-links">
+        <span class="login-info" th:if="${user}" th:text="'Hello, ' + ${user.email}"></span>
+        <a th:if="${user != null}" th:href="@{/mycard(useremail=${user.email})}">My Cart</a>
+        <a th:unless="${user != null}" th:href="@{/createuser}">Login</a>
+    </div>
+</div>
+
+<h1 th:text="${n}"></h1>
+<div class="product-grid">
+    <div class="product-card" th:each="a : ${all}">
+        <img th:src="@{'/img_uploads/' + ${a.image_upload}}" alt="Product Image">
+        <div class="product-details">
+            <h3 th:text="${a.productname}">Product Name</h3>
+            <p th:text="${a.description}">Short Description</p>
+            <p class="price">₹<span th:text="${a.product_price}">0</span></p>
+            <p>Quantity: <span th:text="${a.product_qty}">1</span></p>
+    <div class="buttons">
+            <a th:href="@{/addcard(id=${a.product_id}, useremail=${user.email})}" th:if="${user != null}">Add to Cart</a>
+            <!-- <a th:if="${user != null}" th:href="@{/addcard(useremail=${user.email})}">Add to Cart</a>    -->
+
+            <a th:href="@{/email(useremail=${user.email}, productname=${a.productname})}" th:if="${user != null}" class="butn">Buy Now</a>
+
+    </div>
+
+            <div th:unless="${user != null}">
+                <a th:href="@{/createuser}">Login to add to cart</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

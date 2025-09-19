@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donuts Bar Cafe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8f9fa;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      background: linear-gradient(90deg, #2c3e50, #34495e);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    /* Hover underline */
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      left: 0;
+      bottom: -5px;
+      background: #f39c12;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      padding: 50px 20px;
+      background: #fff;
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 300px;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      color: #2c3e50;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-top: 15px;
+      color: #555;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      background: #f39c12;
+      color: white;
+      font-size: 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #d35400;
+    }
+
+    .hero img {
+      flex: 1;
+      max-width: 500px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      margin: 20px;
+    }
+
+    /* About Section */
+    .about {
+      padding: 50px 20px;
+      background: #f4f4f4;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 32px;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+      color: #555;
+    }
+
+    footer {
+      background-color: #232f3e;
+      color: #ddd;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer .social a {
+      color: #ddd;
+      margin: 0 10px;
+      font-size: 24px;
+    }
+
+    footer .social a:hover {
+      color: #e68a00;
+    }
+    footer {
+      background-color: #232f3e;
+      color: #ddd;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer .social a {
+      color: #ddd;
+      margin: 0 10px;
+      font-size: 24px;
+    }
+  </style>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="products">Products</a>
+    <a href="stafin">Staff</a>
+    <a href="vendors">Vendors</a>
+    <a href="buyers">Users</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Donuts Bar Cafe</h1>
+      <p>Freshly baked donuts, aromatic coffee, and cozy vibes await you.  
+      Shop your favorites online and experience the taste of happiness.</p>
+      <a href="buyers" class="btn">Shop Now</a>
+    </div>
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Cafe" />
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Our Cafe</h2>
+    <p>
+      Donuts Bar Cafe is more than just a place to grab coffee and donuts — it’s a community hub where 
+      friends gather, families enjoy sweet treats, and everyone finds something delightful.  
+      Our mission is to bring joy in every bite with freshly prepared donuts and beverages made with love.
+    </p>
+  </section>
+
+  
+  <footer>
+    <div class="social">
+      <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+      <a href="#"><i class='bx bxl-facebook-square'></i></a>
+      <a href="#"><i class='bx bxl-linkedin-square'></i></a>
+    </div>
+    <p class="copyright">
+      &copy; Donuts Bar Cafe 2024 - All Rights Reserved
+    </p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Success - Donuts Bar Cafe</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #232f3e;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    /* Success Section */
+    .success-section {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .card {
+      max-width: 450px;
+      width: 100%;
+      border-radius: 15px;
+      background: #fff;
+      box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+      padding: 30px;
+      text-align: center;
+    }
+
+    .card i {
+      font-size: 70px;
+      color: #28a745;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin: 10px 0 20px;
+      font-size: 22px;
+      color: #333;
+    }
+    
+    /* Footer */
+    footer {
+      background-color: #232f3e;
+      color: #ddd;
+      padding: 20px;
+      text-align: center;
+    }
+
+    footer .social a {
+      color: #ddd;
+      margin: 0 10px;
+      font-size: 24px;
+      text-decoration: none;
+    }
+
+    footer .social a:hover {
+      color: #e68a00;
+    }
+  </style>
+
+  <!-- Boxicons CDN for icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">Donuts Bar Cafe</div>
+  </div>
+
+  <!-- Success Section -->
+  <section class="success-section">
+    <div class="card">
+      <i class='bx bx-check-circle'></i>
+      <h3>Product Added to Cart!</h3>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="social">
+      <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+      <a href="#"><i class='bx bxl-facebook-square'></i></a>
+      <a href="#"><i class='bx bxl-linkedin-square'></i></a>
+    </div>
+    <p class="copyright">
+      &copy; Donuts Bar Cafe 2024 - All Rights Reserved
+    </p>
+  </footer>
+
+</body>
+</html>

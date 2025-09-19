@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff8f2; /* soft light background */
+      margin: 0;
+      padding: 20px;
+    }
+
+    h5 {
+      text-align: center;
+      font-size: 28px;
+      color:  #e68a00;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    table {
+      width: 90%;
+      margin: auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th {
+      background-color: #e68a00;
+      color: white;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+      font-size: 15px;
+      color: #333;
+    }
+
+    tr:hover {
+      background-color: #fff0e6; /* light orange on hover */
+    }
+
+    a {
+      text-decoration: none;
+      background-color: #e68a00;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    a:hover {
+     background-color: #e68a00;
+    }
+  </style>
+</head>
+<body> 
+    <h5>STAFF DETAILS</h5>
+    <table th:if="${save}">
+        <tr>
+            <th>STAF_ID</th>
+            <th>EMAIL</th>
+            <th>PASSWORD</th>
+            <th>ROLE</th>
+            <th>DELETE</th>
+        </tr>
+        <tr th:each="e:${save}">
+            <td th:text="${e.staff_id}" ></td>
+            <td th:text="${e.email}"></td>
+            <td th:text="${e.password}" ></td>
+            <td th:text="${e.role}" ></td>
+           <td><a th:href="@{/removeStaff/{staff_id}(staff_id=${e.staff_id})}">Delete staff</a></td>
+        </tr>
+        </table> 
+    </div>
+    
+</body>
+</html>

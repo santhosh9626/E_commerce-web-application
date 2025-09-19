@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Products</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      width: 400px;
+    }
+
+    .form-container h4 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 22px;
+      color: #2c3e50;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 10px 5px;
+      font-size: 15px;
+      color: #34495e;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s ease;
+    }
+
+    input[type="text"]:focus {
+      border-color: #e67e22;
+      box-shadow: 0 0 6px rgba(230, 126, 34, 0.4);
+      outline: none;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background: #e67e22; /* Orange */
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: background 0.3s ease, transform 0.2s;
+    }
+
+    input[type="submit"]:hover {
+      background: #ca6f1e; /* Darker orange */
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <form action="oldvendor" method="post">
+      <h4>UPDATE THE PRODUCTS</h4>
+      <table>
+        <tr>
+          <td>PRODUCT NAME</td>
+          <td><input type="text" name="productname" placeholder="Enter product name"></td>
+        </tr>
+        <tr>
+          <td>VENDOR NAME</td>
+          <td><input type="text" name="vendorname" placeholder="Enter vendor name"></td>
+        </tr>
+        <tr>
+          <td>PRICE</td>
+          <td><input type="text" name="price" placeholder="Enter price"></td>
+        </tr>
+        <tr>
+          <td>VENDOR QTY</td>
+          <td><input type="text" name="vendorqty" placeholder="Enter quantity"></td>
+        </tr>
+      </table>
+      <input type="submit" value="Update Product">
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #343a40;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 10px;
+            vertical-align: middle;
+        }
+
+        input[type="text"],
+        input[type="file"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:focus,
+        input[type="file"]:focus {
+            border-color: #80bdff;
+            outline: none;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+           background-color: #e68a00;
+        }
+    </style>
+</head>
+<body>
+    <form method="post"  enctype="multipart/form-data" th:action="@{/upload}">
+      <table>
+            <tr>
+                <td>PRODUCT_ID</td>
+                <td>:</td>
+                <td><input type="text" name="product_id" placeholder="enter the id"></td>
+            </tr>
+            <tr>
+                <td>PRODUCT_NAME</td>
+                <td>:</td>
+                <td><input type="text" name="productname" placeholder="enter the name"></td>
+            </tr>
+            <tr>
+                <td>PRODUCT_PRICE</td>
+                <td>:</td>
+                <td><input type="text" name="product_price" placeholder="enter the price"></td>
+            </tr>
+            <tr>
+                <td>PRODUCT_DESCREPTION</td>
+                <td>:</td>
+                <td><input type="text" name="description" placeholder="Enter the description"></td>
+            </tr>
+            <tr>
+                <td>PRODUCT_QTY</td>
+                <td>:</td>
+                <td><input type="text" name="product_qty" placeholder="enter the qty"></td>
+            </tr>
+            <tr>
+                <td>IMAGE_UPLOAD</td>
+                <td>:</td>
+                <td> <input type="file" name="file" accept="image/**" required /> </td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="VIEW_PRODUCT_DETAILS"></td>
+            </tr>
+        </table>
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f3f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 450px;
+        }
+
+        h4 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 22px;
+            color: #343a40;
+        }
+
+        table {
+            width: 100%;
+        }
+
+        td {
+            padding: 10px;
+            vertical-align: middle;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:focus {
+            border-color: #80bdff;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #ff9900;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #e68a00;
+        }
+
+        span {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #495057;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <form action="stafer" method="post">
+        <table>  
+           <h4>LOGIN FORM IN NEW STAFF</h4>
+           <tr>
+            <td>STAFF_ID</td>
+            <td>:</td>
+            <td><input type="text" name="staff_id" placeholder="enter the staff id"></td>
+           </tr>
+           <tr>
+            <td>EMAIL</td>
+            <td>:</td>
+            <td><input type="text" name="email" placeholder="enter the email"></td>
+           </tr>
+           <tr>
+            <td>PASSWORD</td>
+            <td>:</td>
+            <td><input type="text" name="password" placeholder="enter the password"></td>
+           </tr>
+            <tr>
+            <td>ROLE</td>
+            <td>:</td>
+            <td><input type="text" name="role" placeholder="enter the role"></td>
+           </tr>
+           <tr>
+           <td><button id="btn">LOGIN</button></td>
+           </tr>
+        </table>
+    </form>
+    <span>Allready have an account?<a href="createstaf">Sign In</a></span>
+</body>
+</html>

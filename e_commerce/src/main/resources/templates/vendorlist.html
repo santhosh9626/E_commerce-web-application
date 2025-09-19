@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Products</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      width: 400px;
+    }
+
+    .form-container h4 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 22px;
+      color: #2c3e50;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 10px 5px;
+      font-size: 15px;
+      color: #34495e;
+    }
+
+    input[type="text"], 
+    input[type="number"],
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="number"]:focus,
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border-color: #2980b9;
+      box-shadow: 0 0 6px rgba(41, 128, 185, 0.4);
+      outline: none;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 12px;
+      background: #f39c12;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 15px;
+      transition: background 0.3s ease, transform 0.2s;
+    }
+
+    input[type="submit"]:hover {
+      background: #f39c12;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <form action="newvendor" method="post">
+      <h4>ADD THE PRODUCTS</h4>
+      <table>
+        <tr>
+          <td>VENDOR ID</td>
+          <td><input type="text" name="id" placeholder="Enter vendor id"></td>
+        </tr>
+        <tr>
+          <td>BRAND</td>
+          <td><input type="text" name="brand" placeholder="Enter brand"></td>
+        </tr>
+        <tr>
+          <td>PRODUCT NAME</td>
+          <td><input type="text" name="productname" placeholder="Enter product name"></td>
+        </tr>
+        <tr>
+          <td>VENDOR NAME</td>
+          <td><input type="text" name="vendorname" placeholder="Enter vendor name"></td>
+        </tr>
+        <tr>
+          <td>PRICE</td>
+          <td><input type="text" name="price" placeholder="Enter price"></td>
+        </tr>
+        <tr>
+          <td>EMAIL</td>
+          <td><input type="text" name="email" placeholder="Enter email"></td>
+        </tr>
+        <tr>
+          <td>PASSWORD</td>
+          <td><input type="password" name="password" placeholder="Enter password"></td>
+        </tr>
+      </table>
+      <input type="submit" value="Add Product">
+    </form>
+  </div>
+</body>
+</html>
